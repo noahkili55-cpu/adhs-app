@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(cp -r /home/noah/Dokumente/Privat/Projekt_ADHS /home/noah/Dokumente/Privat/Projekt_ADHS_Kopie --exclude=node_modules)",
+      "Bash(rsync -a --exclude=node_modules /home/noah/Dokumente/Privat/Projekt_ADHS/ /home/noah/Dokumente/Privat/Projekt_ADHS_Kopie/)"
+    ]
+  }
+}

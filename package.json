@@ -1,0 +1,40 @@
+{
+  "name": "adhs-questlog",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n server,client -c yellow,cyan \"env NODE_PATH='' node_modules/.bin/tsx server/index.ts\" \"node_modules/.bin/vite\"",
+    "dev:client": "vite",
+    "dev:server": "env NODE_PATH='' node_modules/.bin/tsx server/index.ts",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "vite build",
+    "build:server": "tsc -p tsconfig.server.json",
+    "start": "NODE_ENV=production node server/dist/index.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.0",
+    "better-sqlite3": "^11.0.0",
+    "clsx": "2.1.1",
+    "hono": "^4.6.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "tailwind-merge": "3.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "concurrently": "^9.0.0",
+    "tailwindcss": "4.1.17",
+    "tsx": "^4.19.0",
+    "typescript": "5.9.3",
+    "vite": "7.2.4",
+    "vite-plugin-pwa": "^1.2.0",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}
